@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10191d">
+  <title>AFTERLIGHT — An Alpine Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html">AFTERLIGHT <span>/ FIELD NOTES</span></a>
+    <nav><a href="explore.html">EXPLORE VISUALS</a><a href="#about">ABOUT</a></nav>
+    <span class="header-coordinate">46° 32' N — 10° 18' E</span>
+  </header>
+
+  <main>
+    <section class="opening" id="top">
+      <div class="film-reel" aria-label="Cinematic sequence of alpine video clips">
+        <video class="film-shot active" id="shotA" autoplay muted playsinline></video>
+        <video class="film-shot" id="shotB" muted playsinline></video>
+        <div class="film-fallback"></div>
+      </div>
+      <div class="opening-vignette"></div>
+      <div class="opening-content">
+        <p class="eyebrow fade-in">AN INTERACTIVE JOURNEY THROUGH THE ALPS</p>
+        <h1 class="main-title fade-in">AFTER<span>LIGHT</span></h1>
+        <p class="opening-line fade-in">Where the mountains keep their secrets.</p>
+        <a class="enter-button fade-in" href="explore.html">ENTER THE LANDSCAPE <span>↗</span></a>
+      </div>
+      <div class="film-progress"><span id="progressBar"></span></div>
+      <div class="opening-meta"><span>FIELD JOURNAL / 001</span><span id="shotCounter">SEQUENCE 01 — 04</span><span>SCROLL TO FEEL THE STILLNESS ↓</span></div>
+      <button class="mute-button" id="muteButton" type="button" aria-pressed="false"><span class="mute-indicator"></span><span id="muteLabel">SOUND OFF</span></button>
+    </section>
+
+    <section class="home-intro" id="about">
+      <div class="eyebrow dark-eyebrow">A PLACE TO GET LOST</div>
+      <div class="intro-columns">
+        <h2>Not just a place.<br><em>A feeling.</em></h2>
+        <div><p>Drift through quiet valleys, follow the edge of glacial water, and watch the light change across ancient peaks.</p><p class="small-note">A collection of landscapes, moments and moving images from the alpine world.</p><a class="inline-link" href="explore.html">STEP INTO THE VISUAL JOURNAL <span>↗</span></a></div>
+      </div>
+    </section>
+  </main>
+  <script src="home.js"></script>
+</body>
+</html>
